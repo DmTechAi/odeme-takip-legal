@@ -1,7 +1,7 @@
 # Kullanım Koşulları
 
-**Son güncelleme:** 26 Mayıs 2026  
-**Yürürlük tarihi:** 26 Mayıs 2026
+**Son güncelleme:** 22 Kasım 2026  
+**Yürürlük tarihi:** 22 Kasım 2026
 
 Ödeme Takip uygulamasını indirip kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Koşulları kabul etmiyorsanız uygulamayı kullanmayınız.
 
@@ -9,7 +9,7 @@
 
 ## 1. Hizmet Tanımı
 
-Ödeme Takip, kişisel ödemelerinizi (faturalar, kiralar, abonelikler vb.) takip etmenizi ve bildirim hatırlatmaları almanızı sağlayan ücretsiz bir mobil uygulamadır.
+Ödeme Takip, kişisel ödemelerinizi (faturalar, kiralar, abonelikler vb.) takip etmenizi ve bildirim hatırlatmaları almanızı sağlayan bir mobil uygulamadır. Uygulama ücretsizdir ve reklam gösterir; reklamlar isteğe bağlı Premium satın alımıyla kaldırılabilir.
 
 Uygulama, **muhasebe yazılımı, finansal danışmanlık aracı veya resmi kayıt sistemi değildir.**
 
@@ -62,26 +62,34 @@ Uygulama, izin verirseniz size yerel hatırlatma bildirimleri gönderir. Bu bild
 
 Verileriniz nasıl işlenir? **Gizlilik Politikası** sayfasını inceleyiniz.
 
-## 7. Üçüncü Taraf Hizmetler
+## 7. Premium ve Reklamlar
 
-Uygulama dış servisleri kullanmaz. Ancak bağlantılar (ör. uygulamada bulunan e-posta linkleri) sizi üçüncü taraf uygulamalarına (Apple Mail, Gmail vb.) yönlendirebilir. Bu üçüncü tarafların politikalarından geliştirici sorumlu değildir.
+- Premium, uygulamadaki reklamları kaldırır ve Premium'a özel özellikleri (AI Koç tam analiz, rapor paylaşımı) açar.
+- **Yıllık abonelik**, dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir ve mağaza hesabınızdan tahsil edilir. İptali App Store / Google Play hesap ayarlarınızdan yapabilirsiniz.
+- **Ömür boyu** satın alım tek seferliktir, yenilenmez.
+- İade işlemleri App Store / Google Play kurallarına tabidir.
+- Önceki satın alımlarınızı Premium ekranındaki "Satın alımları geri yükle" ile geri getirebilirsiniz.
 
-## 8. Değişiklikler
+## 8. Üçüncü Taraf Hizmetler
+
+Uygulama, reklam göstermek için Google AdMob'u ve satın alımları doğrulamak için RevenueCat'i kullanır (ayrıntılar Gizlilik Politikası'nda). Ayrıca bağlantılar (ör. uygulamada bulunan e-posta linkleri) sizi üçüncü taraf uygulamalarına (Apple Mail, Gmail vb.) yönlendirebilir. Bu üçüncü tarafların politikalarından geliştirici sorumlu değildir.
+
+## 9. Değişiklikler
 
 Geliştirici, bu koşulları zaman zaman güncelleyebilir. Önemli değişiklikler uygulama içinde size bildirilir. Güncellenmiş koşulları kabul etmiyorsanız uygulamayı silmeniz tavsiye edilir.
 
-## 9. Hizmetin Sonlandırılması
+## 10. Hizmetin Sonlandırılması
 
 Geliştirici, uygulamayı geliştirmeyi durdurma veya sonlandırma hakkını saklı tutar. Bu durumda, uygulama mevcut sürümüyle çalışmaya devam edebilir ancak güncellemeler verilmez.
 
-## 10. Uygulanacak Hukuk
+## 11. Uygulanacak Hukuk
 
 Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlık halinde **İstanbul Mahkemeleri ve İcra Daireleri** yetkilidir.
 
-## 11. İletişim
+## 12. İletişim
 
 **E-posta:** dmindtechai@gmail.com  
-**Geliştirici:** [Dmora Tech]
+**Geliştirici:** Dmora Tech
 
 ---
 

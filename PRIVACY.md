@@ -1,9 +1,9 @@
 # Gizlilik Politikası
 
-**Son güncelleme:** 22 Kasım 2026  
-**Yürürlük tarihi:** 22 Kasım 2026
+**Son güncelleme:** 14 Aralık 2026  
+**Yürürlük tarihi:** 14 Aralık 2026
 
-Ödeme Takip ("uygulama", "biz") kullanıcılarının gizliliğine önem verir. Bu Gizlilik Politikası, uygulamayı kullanırken hangi verilerin işlendiğini, ne amaçla kullanıldığını ve haklarınızı açıklar.
+Ödeme Takipçim ("uygulama", "biz") kullanıcılarının gizliliğine önem verir. Bu Gizlilik Politikası, uygulamayı kullanırken hangi verilerin işlendiğini, ne amaçla kullanıldığını ve haklarınızı açıklar.
 
 ---
 
@@ -18,7 +18,7 @@ Uygulamada girdiğiniz tüm bilgiler (ödemeler, borçlar, profil bilgileri, aya
 - Reklam amacıyla kullanılmaz
 - İnternet bağlantısı olmadan da çalışır
 
-Ücretsiz sürümde reklam gösterilir ve Premium satın alınabilir. Bu iki hizmetin işlediği sınırlı veriler 4. bölümde açıklanmıştır.
+Ücretsiz sürümde reklam gösterilir ve Premium satın alınabilir. Kullanılan hizmetlerin işlediği sınırlı veriler 4. bölümde açıklanmıştır.
 
 ## 2. Hangi Bilgilere Erişiriz?
 
@@ -27,9 +27,10 @@ Uygulama aşağıdaki bilgilere **cihaz üzerinde** (uzaktan değil) erişir:
 ### Yerel olarak işlenen veriler
 
 - **Ödeme detayları:** ad, tutar, kategori, tarih, tekrarlama bilgisi
-- **Borç kayıtları:** kişi adı, tutar, yön (alacak/borç), opsiyonel not
+- **Borç kayıtları:** kişi adı, tutar, yön (alacak/borç), opsiyonel not, opsiyonel hatırlatma tarihi
+- **Gelir ve para birimi:** aylık gelir, seçilen para birimi
 - **Profil:** ad ve başharfler (sizin girdikleriniz)
-- **Uygulama ayarları:** tema tercihi, bildirim ayarı, AI önerileri tercihi
+- **Uygulama ayarları:** tema tercihi, bildirim ayarı, AI önerileri tercihi, Premium durumu
 
 ### Cihaz izinleri
 
@@ -38,7 +39,7 @@ Uygulama aşağıdaki bilgilere **cihaz üzerinde** (uzaktan değil) erişir:
 
 ### Uygulama erişim YAPMAZ
 
-- Konum bilgisi
+- GPS / hassas konum (AdMob, IP adresinden yaklaşık konum çıkarabilir)
 - Kamera
 - Mikrofon
 - Rehber / Kişiler
@@ -50,17 +51,17 @@ Uygulama aşağıdaki bilgilere **cihaz üzerinde** (uzaktan değil) erişir:
 Uygulama yalnızca cihazınızda planlanan **yerel bildirim**ler kullanır. Bu bildirimler:
 
 - Apple veya Google sunucularına gönderilmez
-- Yalnızca sizin için, ödemenin son tarihinden 24 saat önce planlanır
+- Ödemeler için son tarihten 24 saat önce, borç ve alacaklar için seçtiğiniz günün sabahında planlanır
 - Ayarlar > Bildirimler bölümünden kapatılabilir
 - Bildirim merkezinden tek tek silinebilir
 
 ## 4. Üçüncü Taraf Hizmetleri
 
-Uygulama yalnızca aşağıdaki iki üçüncü taraf hizmeti kullanır. Girdiğiniz ödeme, borç ve gelir kayıtları bu hizmetlerle **paylaşılmaz**.
+Uygulama aşağıdaki üçüncü taraf hizmetleri kullanır. Girdiğiniz ödeme, borç ve gelir kayıtları bu hizmetlerle **paylaşılmaz**.
 
 ### Reklamlar (Google AdMob)
 
-Ücretsiz sürümde Google AdMob reklamları gösterilir. AdMob, reklam sunmak ve ölçmek için cihaz reklam kimliği, IP adresi ve genel cihaz bilgileri gibi verileri işleyebilir. iOS'ta takip iznini vermediğiniz sürece kişiselleştirilmiş reklam gösterilmez. Ayrıntılar: https://policies.google.com/privacy
+Ücretsiz sürümde Google AdMob reklamları gösterilir. AdMob, reklam sunmak ve ölçmek için cihaz/reklam kimliği, IP adresi ve buna dayalı yaklaşık konum, görüntülenen reklamlar ve etkileşimler ile performans ve çökme verilerini işleyebilir. iOS'ta takip iznini vermediğiniz sürece kişiselleştirilmiş reklam gösterilmez. Ayrıntılar: https://policies.google.com/privacy
 
 Premium satın aldığınızda reklam gösterilmez.
 
@@ -68,11 +69,19 @@ Premium satın aldığınızda reklam gösterilmez.
 
 Premium satın alımları App Store / Google Play üzerinden yapılır; ödeme bilgilerinizi görmeyiz. Satın alma durumunu doğrulamak için RevenueCat hizmeti anonim bir kullanıcı kimliği ve satın alma geçmişini işler. Ayrıntılar: https://www.revenuecat.com/privacy
 
+### Döviz kuru (ExchangeRate-API)
+
+Para birimini değiştirdiğinizde open.er-api.com adresinden kur alınır. Yalnızca para birimi kodu istenir; tutarlarınız gönderilmez. Sunucu, her bağlantıda olduğu gibi IP adresinizi görebilir.
+
+### Uygulama güncellemeleri (Expo)
+
+Uygulama, güncelleme kontrolü için Expo sunucularına bağlanır. Platform, uygulama sürümü, rastgele üretilmiş bir kurulum kimliği ve IP adresi iletilebilir.
+
 ### Kullanılmayanlar
 
 - Analitik servisi yok
 - Facebook SDK yok
-- Crash analitik servisi yok
+- Ayrı bir çökme analitiği servisi yok (AdMob kendi tanılama verilerini toplayabilir)
 
 ## 5. Çocukların Gizliliği
 
@@ -80,12 +89,14 @@ Uygulama 13 yaş altı çocuklara yönelik değildir ve bilerek çocuklardan ver
 
 ## 6. Veri Saklama ve Silme
 
-Tüm veriler cihazınızda kaldığı için:
+Girdiğiniz kayıtlar cihazınızda kaldığı için:
 
 - **Saklama:** Siz uygulamayı silene kadar kalır
 - **Silme:** Ayarlar > Tüm Verileri Sil ile anında temizleyebilirsiniz
 - **Yedek:** Ayarlar > Veri Yedek ile JSON formatında dışa aktarıp yeni cihaza taşıyabilirsiniz
 - **Uygulama silindiğinde:** Tüm yerel veriler iOS / Android tarafından otomatik olarak silinir
+
+AdMob ve RevenueCat'in işlediği veriler bu işlemlerle silinmez; talepleriniz için bize yazabilirsiniz.
 
 ## 7. Veri Güvenliği
 
@@ -109,11 +120,11 @@ Yerel depoda olan verileriniz size aittir. Şu hakları her zaman kullanabilirsi
 
 ## 9. Veri İhlali Bildirimi
 
-Girdiğiniz kayıtlar hiç internete çıkmadığı için bu kayıtlar açısından "veri ihlali" riski yapısal olarak yoktur. Yine de cihazınız kaybolur veya çalınırsa, cihazınızı uzaktan silmek için iCloud (iOS) veya Find My Device (Android) hizmetlerini kullanmanızı tavsiye ederiz.
+Kayıtlarınızı sunucularımızda tutmayız. Dışa aktardığınız yedek ve raporların güvenliği sizin sorumluluğunuzdadır. Cihazınız kaybolur veya çalınırsa, cihazınızı uzaktan silmek için iCloud (iOS) veya Find My Device (Android) hizmetlerini kullanmanızı tavsiye ederiz.
 
 ## 10. Politika Değişiklikleri
 
-Bu politika güncellenirse, uygulama içinde size bildirim göstereceğiz. Bu sayfanın en üstündeki "Son güncelleme" tarihi her zaman doğru olacaktır.
+Bu politika güncellenirse yeni metin bu sayfada yayımlanır. Bu sayfanın en üstündeki "Son güncelleme" tarihi her zaman doğru olacaktır.
 
 ## 11. İletişim
 
@@ -125,4 +136,4 @@ Sorularınız veya talepleriniz için:
 
 ---
 
-Bu politika, **Türk Veri Koruma Kanunu (KVKK)** ve **AB Genel Veri Koruma Tüzüğü (GDPR)** ile uyumludur.
+Bu politika, **6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK)** ve **AB Genel Veri Koruma Tüzüğü (GDPR)** dikkate alınarak hazırlanmıştır.

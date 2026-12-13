@@ -1,15 +1,15 @@
 # Kullanım Koşulları
 
-**Son güncelleme:** 22 Kasım 2026  
-**Yürürlük tarihi:** 22 Kasım 2026
+**Son güncelleme:** 14 Aralık 2026  
+**Yürürlük tarihi:** 14 Aralık 2026
 
-Ödeme Takip uygulamasını indirip kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Koşulları kabul etmiyorsanız uygulamayı kullanmayınız.
+Ödeme Takipçim uygulamasını indirip kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Koşulları kabul etmiyorsanız uygulamayı kullanmayınız.
 
 ---
 
 ## 1. Hizmet Tanımı
 
-Ödeme Takip, kişisel ödemelerinizi (faturalar, kiralar, abonelikler vb.) takip etmenizi ve bildirim hatırlatmaları almanızı sağlayan bir mobil uygulamadır. Uygulama ücretsizdir ve reklam gösterir; reklamlar isteğe bağlı Premium satın alımıyla kaldırılabilir.
+Ödeme Takipçim, kişisel ödemelerinizi (faturalar, kiralar, abonelikler vb.) takip etmenizi ve bildirim hatırlatmaları almanızı sağlayan bir mobil uygulamadır. Uygulama ücretsizdir ve reklam gösterir; reklamlar isteğe bağlı Premium satın alımıyla kaldırılabilir.
 
 Uygulama, **muhasebe yazılımı, finansal danışmanlık aracı veya resmi kayıt sistemi değildir.**
 
@@ -72,11 +72,11 @@ Verileriniz nasıl işlenir? **Gizlilik Politikası** sayfasını inceleyiniz.
 
 ## 8. Üçüncü Taraf Hizmetler
 
-Uygulama, reklam göstermek için Google AdMob'u ve satın alımları doğrulamak için RevenueCat'i kullanır (ayrıntılar Gizlilik Politikası'nda). Ayrıca bağlantılar (ör. uygulamada bulunan e-posta linkleri) sizi üçüncü taraf uygulamalarına (Apple Mail, Gmail vb.) yönlendirebilir. Bu üçüncü tarafların politikalarından geliştirici sorumlu değildir.
+Uygulama, reklam göstermek için Google AdMob'u ve satın alımları doğrulamak için RevenueCat'i, döviz kuru için ExchangeRate-API'yi ve güncellemeler için Expo'yu kullanır (ayrıntılar Gizlilik Politikası'nda). Ayrıca bağlantılar (ör. uygulamada bulunan e-posta linkleri) sizi üçüncü taraf uygulamalarına (Apple Mail, Gmail vb.) yönlendirebilir. Bu üçüncü tarafların politikalarından geliştirici sorumlu değildir.
 
 ## 9. Değişiklikler
 
-Geliştirici, bu koşulları zaman zaman güncelleyebilir. Önemli değişiklikler uygulama içinde size bildirilir. Güncellenmiş koşulları kabul etmiyorsanız uygulamayı silmeniz tavsiye edilir.
+Geliştirici, bu koşulları zaman zaman güncelleyebilir. Güncel metin bu sayfada yayımlanır. Güncellenmiş koşulları kabul etmiyorsanız uygulamayı silmeniz tavsiye edilir.
 
 ## 10. Hizmetin Sonlandırılması
 
